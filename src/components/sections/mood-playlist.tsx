@@ -17,7 +17,7 @@ const moods = [
     {
         name: "High Energy",
         icon: <Zap className="w-6 h-6 text-yellow-400" />,
-        image: "https://images.unsplash.com/photo-1533174072545-e8d4aa97edf9?q=80&w=2574&auto=format&fit=crop",
+        image: "https://i0.wp.com/images.squarespace-cdn.com/content/v1/63a297d7d6ecea12d7f5e5e5/1672905043747-2IJDP9MUFTIBKBUHBDVR/image-asset.jpeg?ssl=1",
         description: "Pump-up beats for workouts.",
         color: "bg-yellow-950/40",
         tracks: ["Stronger - Kanye West", "Eye of the Tiger - Survivor"]
@@ -33,7 +33,7 @@ const moods = [
     {
         name: "King of Pop",
         icon: <Music className="w-6 h-6 text-white" />,
-        image: "https://images.unsplash.com/photo-1501386761578-eac6c94ef6d9?q=80&w=2544&auto=format&fit=crop",
+        image: "https://i0.wp.com/i.pinimg.com/originals/d7/b5/c7/d7b5c745a9baf446f77c2762a50161fd.jpg?ssl=1",
         description: "The legendary hits of MJ.",
         color: "bg-purple-950/40",
         tracks: ["Billie Jean", "Smooth Criminal"]

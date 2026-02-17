@@ -6,31 +6,31 @@ import Image from "next/image";
 
 const ingredients = [
     {
-        name: "Avocado",
+        name: "Paneer Pasanda",
         image:
-            "https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?q=80&w=2575&auto=format&fit=crop",
-        benefits: "Healthy Fats",
+            "https://i0.wp.com/www.foodfashionparty.com/wp-content/uploads/2020/10/paneer-pasanda-7-scaled.jpg?ssl=1",
+        benefits: " Good source of calcium and protein",
         color: "bg-green-950/40",
     },
     {
-        name: "Salmon",
+        name: "Raj Kachori",
         image:
-            "https://images.unsplash.com/photo-1599084993091-1cb5c0721cc6?q=80&w=2670&auto=format&fit=crop",
-        benefits: "Omega-3",
+            "https://i0.wp.com/www.cookwithmanali.com/wp-content/uploads/2020/10/Raj-Kachori-Recipe-500x500.jpg?ssl=1",
+        benefits: "Rich in fiber and probiotics",
         color: "bg-orange-950/40",
     },
     {
-        name: "Kale",
+        name: "Butter Chicken",
         image:
-            "https://images.unsplash.com/photo-1524179091875-bf99a9a6daaf?q=80&w=2574&auto=format&fit=crop",
-        benefits: "Vitamin K",
+            "https://i0.wp.com/masalaandchai.com/wp-content/uploads/2022/03/Butter-Chicken.jpg?ssl=1",
+        benefits: "Provides energy and protein from chicken and fats, good for calorie needs",
         color: "bg-green-950/40",
     },
     {
-        name: "Blueberries",
+        name: "Whole Roasted Chicken",
         image:
-            "https://images.unsplash.com/photo-1498557850523-fd3d118b962e?q=80&w=2669&auto=format&fit=crop",
-        benefits: "Antioxidants",
+            "https://i0.wp.com/www.simplyorganic.com/media/wysiwyg/tmp/original-rotisserie-oven-whole-chicken-mobile.jpg?ssl=1",
+        benefits: "High in lean protein",
         color: "bg-blue-950/40",
     },
     {
@@ -75,15 +75,17 @@ export function Ingredients() {
                                     src={item.image}
                                     alt={item.name}
                                     fill
-                                    className="object-cover transition-transform duration-700 group-hover:scale-110 opacity-90"
+                                    className="object-cover transition-all duration-700 group-hover:scale-110 opacity-70 group-hover:opacity-85"
                                 />
-                                <div className="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors" />
+                                {/* Multi-layered gradient overlay for depth */}
+                                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent opacity-80 group-hover:opacity-60 transition-opacity duration-500" />
+                                <div className="absolute inset-0 bg-black/15 group-hover:bg-black/5 transition-all duration-500" />
                             </div>
 
                             <div className="relative h-full flex flex-col justify-end p-4">
-                                <div className="bg-card/90 backdrop-blur-sm p-6 rounded-2xl transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                                <div className="bg-card/95 backdrop-blur-md p-6 rounded-2xl transform translate-y-2 group-hover:translate-y-0 transition-all duration-300 shadow-xl border border-white/10">
                                     <h3 className="text-3xl font-bold mb-1">{item.name}</h3>
-                                    <p className="text-muted-foreground font-medium">{item.benefits}</p>
+                                    <p className="text-muted-foreground font-medium opacity-90">{item.benefits}</p>
                                 </div>
                             </div>
                         </div>
